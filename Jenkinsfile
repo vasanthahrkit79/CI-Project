@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_HUB_REPO = 'manjukolkar007/ecommerce-app'   // Your Docker Hub repo
+        DOCKER_HUB_REPO = 'vasanthakumara79/ecommerce-app'   // Your Docker Hub repo
     }
 
     stages {
